@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Tic Tac Toe - Silang Bulat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 Tic Tac Toe</h1>
+            <p class="subtitle">Permainan Silang Bulat</p>
+        </header>
+
+        <div class="game-info">
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="score-label">Pemain X</span>
+                    <span class="score-value" id="scoreX">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="score-label">Seri</span>
+                    <span class="score-value" id="scoreDraw">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="score-label">Pemain O</span>
+                    <span class="score-value" id="scoreO">0</span>
+                </div>
+            </div>
+
+            <div class="current-player">
+                Giliran: <span id="currentPlayer">X</span>
+            </div>
+        </div>
+
+        <div class="settings">
+            <div class="setting-group">
+                <label for="gridSize">Ukuran Canvas:</label>
+                <select id="gridSize">
+                    <option value="3">3 x 3</option>
+                    <option value="4">4 x 4</option>
+                    <option value="5">5 x 5</option>
+                    <option value="6">6 x 6</option>
+                </select>
+            </div>
+
+            <div class="setting-group">
+                <label for="winLength">Panjang Menang:</label>
+                <select id="winLength">
+                    <option value="3">3 berturut-turut</option>
+                    <option value="4">4 berturut-turut</option>
+                    <option value="5">5 berturut-turut</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="game-container">
+            <canvas id="gameCanvas"></canvas>
+            <div class="game-overlay" id="gameOverlay">
+                <div class="message-box">
+                    <h2 id="gameMessage"></h2>
+                    <button class="btn btn-primary" id="playAgainBtn">Main Lagi</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-secondary" id="resetBtn">Reset Game</button>
+            <button class="btn btn-secondary" id="clearScoreBtn">Hapus Skor</button>
+        </div>
+
+        <div class="high-scores">
+            <h3>🏆 High Scores</h3>
+            <div id="highScoresList"></div>
+        </div>
+
+        <footer>
+            <p>Dibuat dengan Canvas API & JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
